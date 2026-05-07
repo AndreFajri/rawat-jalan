@@ -1,0 +1,35 @@
+# Aplikasi Pencatatan Pasien Rawat Jalan
+
+Aplikasi sederhana berbasis PHP Native dan MySQL untuk pencatatan pasien rawat jalan.
+
+## Fitur
+
+1. Pendaftaran pasien
+2. Data kunjungan pasien
+3. Edit data pasien dan kunjungan
+4. Batal kunjungan
+5. Asesmen rawat jalan
+6. Edit asesmen
+7. Riwayat asesmen pasien
+8. Laporan kunjungan dengan filter
+9. Ringkasan jumlah total kunjungan
+
+## Teknologi
+
+- HTML
+- CSS
+- PHP Native
+- MySQL
+
+## Cara Menjalankan
+
+1. Simpan folder project ke dalam folder `www/rawat-jalan`.
+2. Jalankan Laragon.
+3. Aktifkan Apache dan MySQL.
+4. Buka phpMyAdmin.
+5. Import file `localhost.sql`.
+6. Sesuaikan konfigurasi database pada file `config.php` jika diperlukan.
+7. Jalankan aplikasi melalui browser:
+
+text
+http://localhost/rawat-jalan/
